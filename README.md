@@ -4,7 +4,7 @@
 
 ### Quantitative Researcher · Alpha Signal Design · AI/ML Engineering
 
-I build quant alpha signals and ML systems, validated the way live trading platforms validate them — not the way tutorials do.
+I make quant alpha signals and ML systems. Each signal and system gets the same checks that live trading platforms use.
 
 [LinkedIn](https://linkedin.com/in/vignesh-kumar-u-65442b256) · [Portfolio](https://vignesh-kumar-u.netlify.app) · [Email](mailto:vigneshkumaru06@gmail.com)
 
@@ -12,41 +12,41 @@ I build quant alpha signals and ML systems, validated the way live trading platf
 
 <br/>
 
-## Now
+## At This Time
 
-- 🔬 Researching alpha signals on **WorldQuant BRAIN** across USA, EUR, KOR, ASI, IND, CHN — 60+ submitted models
-- 🏆 Top 1% (2,731 / 292,000+) in WorldQuant Challenge 2026 · Stage 2 Qualifier, IQC 2026 (top 20%)
-- 📄 First-author paper (**RakshaSetu**) accepted & presented at IEEE CONIT 2026
-- 🎓 B.Tech, AI & Data Science — graduated May 2026
-- 🎯 Open to quant research, data science, and AI/ML engineering roles
+- 🔬 I do research on alpha signals on **WorldQuant BRAIN** for USA, EUR, KOR, ASI, IND and CHN. I sent more than 60 models.
+- 🏆 I was in the top 1% (2,731 of 292,000+) in WorldQuant Challenge 2026. I got to Stage 2 of IQC 2026 (top 20%).
+- 📄 I am the first author of **RakshaSetu**. IEEE CONIT 2026 accepted the paper. I spoke about the paper at the conference.
+- 🎓 I have a B.Tech in AI and Data Science. I got my degree in May 2026.
+- 🎯 I want work in quant research, data science or AI/ML engineering.
 
 <br/>
 
-## Featured Work
+## Primary Projects
 
-**[PaperPulse](https://github.com/viki22uied/PaperPulse)** — Research-paper trust-scoring engine
-Applies alpha-validation rigor from quant research to score and digest academic papers using NLP-derived trust signals.
+**[PaperPulse](https://github.com/viki22uied/PaperPulse)**: Trust scores for research papers  
+This engine uses the alpha-validation checks from quant research. It gives a trust score and a summary for each academic paper. NLP gives the trust signals.
 `Python` `NLP` `Quant Signal Design`
 
-**RakshaSetu** — Smart tourist safety monitoring system *(IEEE CONIT 2026, first author)*
-LSTM-autoencoder anomaly detection on GPS trajectories (92% accuracy, sub-2s alerts) with geo-fencing and a blockchain identity layer, tested on 250K+ simulated GPS samples.
+**RakshaSetu**: Safety monitor for tourists *(IEEE CONIT 2026, first author)*  
+An LSTM autoencoder finds GPS paths that are not usual. The precision is 92%. The system sends alerts in a maximum of 2 seconds. The system also uses geo-fencing and a blockchain identity layer. I did tests on the system with more than 250K simulated GPS samples.
 `LSTM` `Geo-Fencing` `Solidity`
 
-**Hercules Finance AI** — Financial planning for gig workers *(Top 30, SEBI Global FinTech Festival)*
-Income forecasting for irregular earners, sentiment-based distress detection, and multilingual (EN/HI/MR) UPI simulation.
+**Hercules Finance AI**: Financial planning for gig workers *(Top 30, SEBI Global FinTech Festival)*  
+The app calculates the possible future income of workers who do not get regular pay. It uses sentiment to find workers who have money problems. It also makes a simulation of UPI payments in English, Hindi and Marathi.
 `FastAPI` `React` `Gemini`
 
-**Financial Crime Detection Pipeline** — Graph-based suspicious-network detection
-Strongly-connected-components and betweenness-centrality analysis over 1M+ transactions, with an interactive Tableau drill-down dashboard.
+**Financial Crime Detection Pipeline**: Find suspicious networks with graphs  
+The pipeline does an analysis of more than 1M transactions. It uses strongly connected components and betweenness centrality. A Tableau dashboard shows the data for each result.
 `Scikit-learn` `NetworkX` `Tableau`
 
 <details>
 <summary>More projects</summary>
 <br/>
 
-**LEARNING-AID** — Semantic OER recommendation system using Whisper transcription, spaCy/KeyBERT concept extraction, and FAISS/Qdrant vector search benchmarked over 1,000+ resources.
+**LEARNING-AID**: This system finds open educational resources that have the correct meaning for the user. Whisper makes transcripts. spaCy and KeyBERT find the concepts. FAISS and Qdrant do the vector search. I did tests on the system with more than 1,000 resources.
 
-**DeepWork AI** — Hardware-triggered focus-session desktop app *(Top 50, Logitech Dev Studio Hackathon)*; browser workspace capture/restore and a TF-IDF + logistic-regression notification triage dashboard.
+**DeepWork AI** *(Top 50, Logitech Dev Studio Hackathon)*: This desktop app starts a focus session when you push a hardware button. It keeps browser workspaces and opens them again. A dashboard puts notifications in a sequence with TF-IDF and logistic regression.
 
 </details>
 
@@ -62,17 +62,17 @@ Strongly-connected-components and betweenness-centrality analysis over 1M+ trans
 
 <br/>
 
-## Recognition
+## Awards
 
 | | |
 |---|---|
-| **WorldQuant Challenge 2026** | Top 1% — Gold (2,731 / 292,000+) |
-| **IEEE CONIT 2026** | First author — RakshaSetu |
-| **SEBI Global FinTech Festival** | Top 30 nationally |
+| **WorldQuant Challenge 2026** | Top 1%, Gold (2,731 of 292,000+) |
+| **IEEE CONIT 2026** | First author, RakshaSetu |
+| **SEBI Global FinTech Festival** | Top 30 in India |
 | **IIT Madras Design Blitz** | 1st Runner-Up |
-| **Logitech Dev Studio Hackathon** | Top 50 globally |
+| **Logitech Dev Studio Hackathon** | Top 50 in the world |
 
-<sub>Also published at IEEE ISAECT 2025 (IEEE Xplore, [DOI](https://doi.org/10.1109/ISAECT68904.2025.11318700)) · Mumbai Hacks 2025 Top 100/3,500+ · Tata Crucible Karnataka Top 8</sub>
+<sub>I also wrote a paper for IEEE ISAECT 2025 (IEEE Xplore, [DOI](https://doi.org/10.1109/ISAECT68904.2025.11318700)). Other results: Mumbai Hacks 2025, top 100 of 3,500+. Tata Crucible Karnataka, top 8.</sub>
 
 <br/>
 
