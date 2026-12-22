@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="banner.svg" alt="Vignesh Kumar U — Quantitative Researcher" width="900"/>
+<img src="banner.svg" alt="Vignesh Kumar U, ML and Data Engineer" width="900"/>
 
-### Quantitative Researcher · Alpha Signal Design · AI/ML Engineering
+### ML Engineering · Data Pipelines · Applied AI
 
-I make quant alpha signals and ML systems. Each signal and system gets the same checks that live trading platforms use.
+I build data pipelines and ML systems, with tests to show that they work.
 
 [LinkedIn](https://linkedin.com/in/vignesh-kumar-u-65442b256) · [Portfolio](https://vignesh-kumar-u.netlify.app) · [Email](mailto:vigneshkumaru06@gmail.com)
 
@@ -12,41 +12,42 @@ I make quant alpha signals and ML systems. Each signal and system gets the same 
 
 <br/>
 
-## At This Time
+## About Me
 
-- 🔬 I do research on alpha signals on **WorldQuant BRAIN** for USA, EUR, KOR, ASI, IND and CHN. I sent more than 60 models.
-- 🏆 I was in the top 1% (2,731 of 292,000+) in WorldQuant Challenge 2026. I got to Stage 2 of IQC 2026 (top 20%).
-- 📄 I am the first author of **RakshaSetu**. IEEE CONIT 2026 accepted the paper. I spoke about the paper at the conference.
-- 🎓 I have a B.Tech in AI and Data Science. I got my degree in May 2026.
-- 🎯 I want work in quant research, data science or AI/ML engineering.
+- 🎓 I am doing my master's in AI and ML. I have a B.Tech in AI and Data Science (May 2026).
+- 🎯 I am looking for work in ML engineering, MLOps, applied AI, data engineering or analytics engineering.
+- 🏆 I was in the top 1% (2,731 of 292,000+) in WorldQuant Challenge 2026.
+- 📄 I have two IEEE conference papers.
 
 <br/>
 
-## Primary Projects
+## Main Projects
 
-**[PaperPulse](https://github.com/viki22uied/PaperPulse)**: Trust scores for research papers  
-This engine uses the alpha-validation checks from quant research. It gives a trust score and a summary for each academic paper. NLP gives the trust signals.
-`Python` `NLP` `Quant Signal Design`
+**[PaperPulse](https://github.com/viki22uied/PaperPulse)**: Finds research papers worth reading  
+A daily pipeline that loads AI, maths and finance papers from arXiv into Postgres. Each paper gets a score for how much useful information it gives. Bad records are set aside, and data tests run on every build.
+`Python` `Postgres` `dbt` `Airflow` `Docker` `GitHub Actions`
 
-**RakshaSetu**: Safety monitor for tourists *(IEEE CONIT 2026, first author)*  
-An LSTM autoencoder finds GPS paths that are not usual. The precision is 92%. The system sends alerts in a maximum of 2 seconds. The system also uses geo-fencing and a blockchain identity layer. I did tests on the system with more than 250K simulated GPS samples.
-`LSTM` `Geo-Fencing` `Solidity`
+**[Plumbline](https://github.com/viki22uied/plumbline)**: Checks if a pricing model is correct  
+It compares an option pricing model with known maths and four kinds of reference engines. Then it reports what is wrong in plain language.
+`Python` `Model Validation` `Monte Carlo` `CI`
 
-**Hercules Finance AI**: Financial planning for gig workers *(Top 30, SEBI Global FinTech Festival)*  
-The app calculates the possible future income of workers who do not get regular pay. It uses sentiment to find workers who have money problems. It also makes a simulation of UPI payments in English, Hindi and Marathi.
-`FastAPI` `React` `Gemini`
+**[Intent Divergence Engine](https://github.com/viki22uied/intent-divergence-engine)**: Checks AI-written code against the request  
+It turns a request into claims that can be tested, writes tests for them, and reports what does not match. It works as a command line tool and a GitHub Action.
+`Python` `LLM` `Hypothesis` `pytest`
 
-**Financial Crime Detection Pipeline**: Find suspicious networks with graphs  
-The pipeline does an analysis of more than 1M transactions. It uses strongly connected components and betweenness centrality. A Tableau dashboard shows the data for each result.
-`Scikit-learn` `NetworkX` `Tableau`
+**[Content Refresh Scoring](https://github.com/viki22uied/ML)**: Ranks which web pages to fix first  
+A random forest on 30,000 pages from my FlyRank internship. On clients it had not seen, it scored 0.75 AUC against 0.63 for a simple rule. The report also shows where the result is weak.
+`scikit-learn` `pandas` `DuckDB`
 
 <details>
 <summary>More projects</summary>
 <br/>
 
-**LEARNING-AID**: This system finds open educational resources that have the correct meaning for the user. Whisper makes transcripts. spaCy and KeyBERT find the concepts. FAISS and Qdrant do the vector search. I did tests on the system with more than 1,000 resources.
+**[RakshaSetu](https://github.com/viki22uied/Raksha)** *(IEEE CONIT 2026, first author)*: A safety backend for tourists with live alerts and geofencing. The public code finds unusual movement with rules.
 
-**DeepWork AI** *(Top 50, Logitech Dev Studio Hackathon)*: This desktop app starts a focus session when you push a hardware button. It keeps browser workspaces and opens them again. A dashboard puts notifications in a sequence with TF-IDF and logistic regression.
+**Hercules Finance AI** *(Top 30, SEBI Global FinTech Festival)*: Financial planning for gig workers who do not get regular pay.
+
+**DeepWork AI** *(Top 50, Logitech Dev Studio Hackathon)*: A desktop app that starts a focus session when you push a hardware button.
 
 </details>
 
@@ -56,9 +57,9 @@ The pipeline does an analysis of more than 1M transactions. It uses strongly con
 
 | Area | Tools |
 |---|---|
-| Quant / Research | `Python`, `R`, Statistical Modeling, Time-Series Analysis |
-| AI/ML | PyTorch, Scikit-learn, FAISS, Qdrant, spaCy, Whisper |
-| Backend | FastAPI, PostgreSQL, Docker, Redis, Kafka |
+| Data | Python, SQL, PostgreSQL, dbt, Airflow, DuckDB |
+| ML and AI | scikit-learn, PyTorch, spaCy, LLM APIs |
+| Tools | FastAPI, Docker, GitHub Actions, pytest |
 
 <br/>
 
