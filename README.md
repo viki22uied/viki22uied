@@ -43,7 +43,7 @@ A random forest on 30,000 pages from my FlyRank internship. On clients it had no
 <summary>More projects</summary>
 <br/>
 
-**[RakshaSetu](https://github.com/viki22uied/Raksha)** *(IEEE CONIT 2026, first author)*: A safety backend for tourists with live alerts and geofencing. The public code finds unusual movement with rules.
+**[RakshaSetu](https://github.com/viki22uied/Raksha)** *(IEEE CONIT 2026, first author)*: A safety backend for tourists with live alerts and geofencing. It finds unusual movement with an LSTM trained on simulated trips.
 
 **Hercules Finance AI** *(Top 30, SEBI Global FinTech Festival)*: Financial planning for gig workers who do not get regular pay.
 
