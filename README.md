@@ -1,22 +1,27 @@
 <div align="center">
 
-<img src="banner.svg" alt="Vignesh Kumar U, ML and Data Engineer" width="900"/>
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/header-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" alt="Vignesh Kumar U, AI and ML Engineer. I build data pipelines and ML systems, and I test them from end to end." width="900"></picture>
 
-### ML Engineer · MLOps · Data Engineering · Applied AI
-
-I build data pipelines and ML systems, and I test them from end to end.
-
-[LinkedIn](https://linkedin.com/in/vignesh-kumar-u-65442b256) · [Portfolio](https://vignesh-kumar-u.netlify.app) · [Email](mailto:vigneshkumaru06@gmail.com)
+**[Portfolio](https://vignesh-kumar-u.netlify.app)** &nbsp;·&nbsp; **[LinkedIn](https://linkedin.com/in/vignesh-kumar-u-65442b256)** &nbsp;·&nbsp; **[Email](mailto:vigneshkumaru06@gmail.com)**
 
 </div>
 
-## About
+I study for a master's degree in AI and ML, and I have a B.Tech in AI and Data Science (May 2026). I am the first author of an IEEE conference paper.
 
-- I study for a master's degree in AI and ML. I have a B.Tech in AI and Data Science (May 2026).
-- I want a job in ML engineering, MLOps, applied AI, data engineering or analytics engineering.
-- I am the first author of an IEEE conference paper. I have two IEEE papers in total.
+**I want a job in ML engineering, MLOps, applied AI, data engineering or analytics engineering.**
 
 ## Main Projects
+
+<p align="center">
+<a href="https://github.com/viki22uied/PaperPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paperpulse-dark.svg"><img src="assets/paperpulse-light.svg" alt="PaperPulse: a daily pipeline that loads AI, maths and finance papers into Postgres and scores each one. The first run loaded more than 1,700 papers, and 26 data tests run on each build." width="410"></picture></a>
+<a href="https://github.com/viki22uied/ML"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/content-refresh-dark.svg"><img src="assets/content-refresh-light.svg" alt="Content Refresh Scoring: ranks 30,000 web pages for repair. On new clients, the AUC was 0.75. A simple rule got 0.63." width="410"></picture></a>
+<a href="https://github.com/viki22uied/plumbline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plumbline-dark.svg"><img src="assets/plumbline-light.svg" alt="Plumbline: compares an option pricing model with known mathematics and reports each error in plain language." width="410"></picture></a>
+<a href="https://github.com/viki22uied/intent-divergence-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intent-divergence-dark.svg"><img src="assets/intent-divergence-light.svg" alt="Intent Divergence Engine: tests AI-written code against the request for that code." width="410"></picture></a>
+</p>
+
+<details>
+<summary><b>Project details</b></summary>
+<br>
 
 | Project | Function | Result |
 |---|---|---|
@@ -25,14 +30,7 @@ I build data pipelines and ML systems, and I test them from end to end.
 | **[Intent Divergence Engine](https://github.com/viki22uied/intent-divergence-engine)** | It compares AI-written code with the request for that code. It writes the tests and runs them. | It operates as a command line tool and as a GitHub Action. |
 | **[Content Refresh Scoring](https://github.com/viki22uied/ML)** | It ranks 30,000 web pages and shows an editor which pages to repair first. | On new clients, the AUC was 0.75. A simple rule got 0.63. |
 
-### Tools in Each Project
-
-| Project | Tools |
-|---|---|
-| PaperPulse | Python, Postgres, dbt, Airflow, Docker, GitHub Actions |
-| Plumbline | Python, C++, NumPy, Monte Carlo, GitHub Actions |
-| Intent Divergence Engine | Python, LLM APIs, Hypothesis, pytest |
-| Content Refresh Scoring | scikit-learn, pandas, DuckDB |
+</details>
 
 ## More Projects
 
@@ -45,11 +43,7 @@ I build data pipelines and ML systems, and I test them from end to end.
 
 ## Skills
 
-| Area | Tools |
-|---|---|
-| Data | Python, SQL, PostgreSQL, dbt, Airflow, DuckDB |
-| ML and AI | scikit-learn, PyTorch, spaCy, LLM APIs, vector search |
-| MLOps | Docker, GitHub Actions, FastAPI, drift detection, pytest |
+<picture><source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/skills-small-dark.svg"><source media="(max-width: 600px)" srcset="assets/skills-small-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" alt="Skills. Data: Python, SQL, PostgreSQL, dbt, Airflow, DuckDB. Model: scikit-learn, PyTorch, spaCy, LLM APIs, vector search. Deploy: FastAPI, Docker, GitHub Actions. Monitor: drift detection, data tests, pytest." width="900"></picture>
 
 ## Awards and Papers
 
@@ -65,8 +59,8 @@ I build data pipelines and ML systems, and I test them from end to end.
 | **Tata Crucible Karnataka** | Top 8 |
 
 <div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=viki22uied&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=0E75B6&icon_color=0E75B6&text_color=c9d1d9&count_private=true&hide_rank=false)
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/viki22uied/viki22uied/output/github-contribution-grid-snake-dark.svg"><img src="https://raw.githubusercontent.com/viki22uied/viki22uied/output/github-contribution-grid-snake.svg" alt="My GitHub contributions" width="850"></picture>
 
 <sub>Bengaluru, India</sub>
 </div>
