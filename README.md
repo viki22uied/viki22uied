@@ -13,10 +13,12 @@ I study for a master's degree in AI and ML, and I have a B.Tech in AI and Data S
 ## Main Projects
 
 <p align="center">
-<a href="https://github.com/viki22uied/PaperPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paperpulse-dark.svg"><img src="assets/paperpulse-light.svg" alt="PaperPulse: a daily pipeline that loads AI, maths and finance papers into Postgres and scores each one. The first run loaded more than 1,700 papers, and 26 data tests run on each build." width="410"></picture></a>
-<a href="https://github.com/viki22uied/ML"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/content-refresh-dark.svg"><img src="assets/content-refresh-light.svg" alt="Content Refresh Scoring: ranks 30,000 web pages for repair. On new clients, the AUC was 0.75. A simple rule got 0.63." width="410"></picture></a>
 <a href="https://github.com/viki22uied/plumbline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/plumbline-dark.svg"><img src="assets/plumbline-light.svg" alt="Plumbline: compares an option pricing model with known mathematics and reports each error in plain language." width="410"></picture></a>
+<a href="https://github.com/viki22uied/LEARNING-AID"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/learning-aid-dark.svg"><img src="assets/learning-aid-light.svg" alt="LEARNING-AID: changes speech to text and finds free learning material on the same subject. It changes 10 seconds of speech to text in 1.7 seconds, and searches 50,000 vectors in 3 ms." width="410"></picture></a>
+<a href="https://github.com/viki22uied/PaperPulse"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paperpulse-dark.svg"><img src="assets/paperpulse-light.svg" alt="PaperPulse: a daily pipeline that loads AI, maths and finance papers into Postgres and scores each one. The first run loaded more than 1,700 papers, and 26 data tests run on each build." width="410"></picture></a>
+<a href="https://github.com/viki22uied/Financial-Crime-Detection-Pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/financial-crime-dark.svg"><img src="assets/financial-crime-light.svg" alt="Financial Crime Detection: finds money that moves in circles between accounts and scores each payment. Precision 0.97 and recall 0.81 on synthetic data." width="410"></picture></a>
 <a href="https://github.com/viki22uied/intent-divergence-engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/intent-divergence-dark.svg"><img src="assets/intent-divergence-light.svg" alt="Intent Divergence Engine: tests AI-written code against the request for that code." width="410"></picture></a>
+<a href="https://github.com/viki22uied/Deepworkai"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/deepwork-dark.svg"><img src="assets/deepwork-light.svg" alt="Deep Work AI: a Logitech plugin that saves your workspace, holds notifications, and restores your windows and tabs." width="410"></picture></a>
 </p>
 
 <details>
@@ -25,21 +27,21 @@ I study for a master's degree in AI and ML, and I have a B.Tech in AI and Data S
 
 | Project | Function | Result |
 |---|---|---|
-| **[PaperPulse](https://github.com/viki22uied/PaperPulse)** | A pipeline loads AI, maths and finance papers into Postgres each weekday. It gives each paper a score. | The first run loaded more than 1,700 papers. 26 data tests run on each build. |
 | **[Plumbline](https://github.com/viki22uied/plumbline)** | It compares an option pricing model with known mathematics. It reports each error in plain language. | The tests run on Linux, macOS and Windows. |
+| **[LEARNING-AID](https://github.com/viki22uied/LEARNING-AID)** | It changes speech to text, finds the key concepts, and finds free learning material by meaning. | On a laptop, it changes 10 seconds of speech to text in 1.7 seconds. A search of 50,000 vectors takes 3 ms. |
+| **[PaperPulse](https://github.com/viki22uied/PaperPulse)** | A pipeline loads AI, maths and finance papers into Postgres each weekday. It gives each paper a score. | The first run loaded more than 1,700 papers. 26 data tests run on each build. |
+| **[Financial Crime Detection](https://github.com/viki22uied/Financial-Crime-Detection-Pipeline)** | It finds money that moves in circles between accounts. A trained model gives each payment a risk score. | On synthetic data, the precision was 0.97 and the recall was 0.81. |
 | **[Intent Divergence Engine](https://github.com/viki22uied/intent-divergence-engine)** | It compares AI-written code with the request for that code. It writes the tests and runs them. | It operates as a command line tool and as a GitHub Action. |
-| **[Content Refresh Scoring](https://github.com/viki22uied/ML)** | It ranks 30,000 web pages and shows an editor which pages to repair first. | On new clients, the AUC was 0.75. A simple rule got 0.63. |
+| **[Deep Work AI](https://github.com/viki22uied/Deepworkai)** | A Logitech plugin saves the workspace, holds notifications, and restores windows and tabs. | It was in the top 50 of the Logitech Dev Studio Hackathon. |
 
 </details>
 
 ## More Projects
 
+- **[Content Refresh Scoring](https://github.com/viki22uied/ML):** It ranks 30,000 web pages and shows an editor which pages to repair first. On new clients, the AUC was 0.75. A simple rule got 0.63.
 - **[RakshaSetu](https://github.com/viki22uied/Raksha):** A safety system for tourists, with live alerts. An LSTM finds unusual movement. It had 93.8% precision and 90.0% recall on simulated trips.
-- **[LEARNING-AID](https://github.com/viki22uied/LEARNING-AID):** It changes speech to text and finds free learning material on the same subject. It uses Whisper, vector search and FastAPI.
 - **[Drift Monitor](https://github.com/viki22uied/silent):** It finds changes in model input data and estimates the accuracy of the model without labels.
-- **[Financial Crime Detection](https://github.com/viki22uied/Financial-Crime-Detection-Pipeline):** It finds money that moves in circles between accounts. A trained model gives each payment a risk score. The test data is synthetic.
 - **[Hercules Finance AI](https://github.com/viki22uied/Hercules-tasvi):** A financial planner for gig workers who do not get regular pay.
-- **[DeepWork AI](https://github.com/viki22uied/Deepworkai):** A Windows app that starts a focus session from a hardware button.
 
 ## Skills
 
